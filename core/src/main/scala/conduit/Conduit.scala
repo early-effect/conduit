@@ -19,9 +19,9 @@ abstract class Conduit[M: FastEq as eq, E] private (private val stateRef: Ref[Co
 
   val fastEq: FastEq[M] = eq
 
-  /** Synchronous façade that runs each call against [[Runtime.default]]. Useful for UI threads or interop with code
-    * that can't `await` a ZIO effect. The type is the nested [[Conduit.Unsafe]] class — NOT a path-dependent singleton
-    * — which keeps it usable inside zio-test smart assertions and other macro-based tools.
+  /** Synchronous façade that runs each call against `Runtime.default`. Useful for UI threads or interop with code that
+    * can't `await` a ZIO effect. The type is the nested [[Conduit.Unsafe]] class — NOT a path-dependent singleton —
+    * which keeps it usable inside zio-test smart assertions and other macro-based tools.
     */
   val unsafe: Conduit.Unsafe[M, E] = new Conduit.Unsafe[M, E](self)
 

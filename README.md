@@ -2,7 +2,7 @@
 
 Actions go in, a handler returns the next model, and a listener runs only when FastEq says its slice changed.
 
-**[Docs](https://www.earlyeffect.rocks/conduit)** (`sbt docsPreview` locally)
+**[Docs](https://www.earlyeffect.rocks/conduit)** (`./histos serve` locally)
 
 [![Maven Central](https://img.shields.io/maven-central/v/rocks.earlyeffect/conduit_3.svg)](https://mvnrepository.com/artifact/rocks.earlyeffect/conduit_3)
 
@@ -10,7 +10,7 @@ Actions go in, a handler returns the next model, and a listener runs only when F
 
 Docs are [Specular](https://www.earlyeffect.rocks/specular/) DocSpecs: examples assert in CI, diagrams are mermoid renders, and the live widgets are a real `Conduit` (ascent is a **docs-only** dependency).
 
-**[→ conduit on earlyeffect.rocks](https://www.earlyeffect.rocks/conduit)** (`sbt docsPreview` locally)
+**[→ conduit on earlyeffect.rocks](https://www.earlyeffect.rocks/conduit)** (`./histos serve` locally)
 
 | Topic | What's in it |
 | --- | --- |
