@@ -1,38 +1,32 @@
 # macOS
 .DS_Store
 
-# sbt specific
-dist/*
-target/
-lib_managed/
-src_managed/
-project/boot/
-project/plugins/project/
-project/local-plugins.sbt
-.history
-.ensime
-.ensime_cache/
-.sbt-scripted/
-local.sbt
-
-# Bloop
-.bsp
-
-# VS Code
-.vscode/
+# Histos build outputs
+/.histos/
+/.scala-build/
+/dist/
+/target/
+*/target/
+/out/
 
 # Metals
 .bloop/
 .metals/
 metals.sbt
 *.semanticdb
-build.sbt.semanticdb
 
-# IDEA
-.idea
-.idea_modules
+# BSP connection file is useful to commit; other BSP state is not.
+.bsp/*
+!.bsp/histos.json
+*/.bsp/
+
+# IDE
+.idea/
+.idea_modules/
 /.worksheet/
+.vscode/
 
+# Local tool state
 .mcp.json
 .claude/
 .cursor/
