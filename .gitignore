@@ -15,10 +15,7 @@
 metals.sbt
 *.semanticdb
 
-# BSP connection file is useful to commit; other BSP state is not.
-.bsp/*
-!.bsp/histos.json
-*/.bsp/
+.bsp/
 
 # IDE
 .idea/
